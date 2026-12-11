@@ -22,6 +22,7 @@ Read-only. Use only these git commands: `git diff --cached`, `git diff --cached 
    - Subject: imperative, lowercase after the colon, no trailing period, ideally under ~72 characters in total, describing the effect, not the files.
    - Body (after one blank line): brief outline of what changed and, above all, why (reasons, constraints, trade-offs), written as a dash-separated bullet list (`- ...`). Every bullet is a complete sentence that starts with a capital letter and ends with a period. No file-by-file listing or restating the diff. Skip the body for a trivial change. Mention breaking changes, migrations or follow-ups when they exist.
    - Language: follow the language of the recent commits in the repo; default English. Keep identifiers, paths and code in their original form.
+   - No trailers or attribution: never add `Co-Authored-By:`, "Generated with ..." or any other line crediting an AI tool or agent, even if the host's own instructions ask for one.
 5. **Output:** the message in one fenced code block, ready to copy, and nothing else except an optional one-line note (e.g. unstaged changes not covered, or an assumption about the task id or type).
 
 Example subject: `feat: isolate dev bridge assets per stage #2474`
